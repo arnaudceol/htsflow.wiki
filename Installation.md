@@ -27,7 +27,7 @@ Before to start, it is necessary to choose where will be installed the different
 It is possible to choose a single or different directories, which should be defined in the configuration file **htsflow.ini** available in the **conf** directory. We use a structure with brackets to be able to reuse any variable.
 
 For instance if we define:
-`HTSFLOW_HOME=/home/htsflow and HTSFLOW_INPUT = [HTSFLOW_HOME]/data/ then HTSFLOW_INPUT will be interpreted as /home/htsflow/data/.`
+`HTSFLOW_HOME=/home/htsflow and HTSFLOW_INPUT = [HTSFLOW_HOME]/data/` then `HTSFLOW_INPUT will be interpreted as /home/htsflow/data/.`
 
 
 # Install the website:
