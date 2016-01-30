@@ -13,4 +13,4 @@ The data in HTS Flow is divided between input and output files. The input and ou
 * **preprocess**: temporary data produced by primary analysis. Its content is removed at the end of each run.
 * **primary**: results of primary analysis
 * **secondary**: result of secondary analysis
-* **users**: a folder is created for each user in this directory. The user’s directory contains scripts, output and log files.
+* **users**: a folder is created for each user in this directory. The user’s directory contains the output of the analyses. For each analysis a folder is created, which name is composed of one letter (P: primary analysis, S: secondary analysis, M: merging) followed by the id of the analysis. It contains the scripts, output and log files of the analysis.
