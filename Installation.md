@@ -26,9 +26,7 @@ Before to start, it is necessary to choose where will be installed the different
 
 # Which files should I configure?
 
-1. **conf/htsflow.ini** (available in the conf/ directory) is the main confirguration file. It should be edited and configured with the paths for all the input/output directories and programs used by the pipeline. It uses a structure with brackets to be able to reuse any variable.
-
-For instance if we define:
+1. **conf/htsflow.ini** (available in the conf/ directory) is the main confirguration file. It should be edited and configured with the paths for all the input/output directories and programs used by the pipeline. It uses a structure with brackets to be able to reuse any variable. For instance if we define:
 `HTSFLOW_HOME=/home/htsflow and HTSFLOW_INPUT = [HTSFLOW_HOME]/data/` then `HTSFLOW_INPUT will be interpreted as /home/htsflow/data/.`
 
 2. **conf/db.ini**: contains the configuration for the htsflow database, and (if used), the configuration for the LIMS.
