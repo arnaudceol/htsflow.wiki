@@ -54,6 +54,12 @@ Then import the model and functions:
 
 You can use different user, hostname and database name. In this case the database configuration file (by default **conf/db.ini**) should be updated accordingly.
 
+Alternativly, you can use phpMySql (installed by default with Bitnami LAMP):
+* open http://127.0.0.1:8080/phpmyadmin/ in a browser,
+* click "new" to create a new database and call it "htsflowdb"
+* select "htsflowdb"->import, press browse and select the file installation/sql/create/create_htsflowdb.sql and press the GO button
+
+
 # Binaries and libraries
 Genomic tools and libraries are often updated and we recommend to use versions on which HTS flow has been tested in order to ensure the stability of the pipeline and the reproducibility of the results.
 
