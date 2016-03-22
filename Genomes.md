@@ -1,37 +1,19 @@
 The location of the genomes is specified in HTS-flow configuration file, under the property **HTSFLOW_GENOMES**
 
-How to prepare the genomes:
+An installation script will download the genomes from https://support.illumina.com/sequencing/sequencing_software/igenome.html, download or create an annotation library for R, and index the genomes.
 
-1. Go to the genome folder.
-2. Create a subfolder in this path.
+The genomes to install are configured in conf/genomes.txt. This file is space separated and contains four columns:
+* Species: name of the species, e.g. Homo sapiens
+* host: UCSC is prefered, Ensembl is also accepted
+* version: version of the assembly, e.g. hm19
+* txdb_library: name of the R library that contains transcript annotations. This library will be either downloaded from bioconductor if available or created by the script. e.g. TxDb.Hsapiens.UCSC.hg19.knownGene  
+* annotation_library: R library for genome annotations, it should be available from Bioconductor. e.g. org.Hs.eg.db
+* ucsc_table: name of the UCSC table that contains information about the genes. e.g. knownGene, refGene, sgdGene 
 
-`mkdir <genome>`
+Run the installation script:
 
-`cd <genome>`
+`export HTSFLOW_CONF=<path to theconfiguration file>`
 
-3. Create inside this folder a folder that will contains the GTF file used by the RNAseq pipeline for annotating genes.
+`cd pipeline/`
 
-`mkdir GTF/`
-
-4. Download the the genome from https://support.illumina.com/sequencing/sequencing_software/igenome.html and untar it.
-
-`wget <iGenome-url>`
-
-`tar xzf <iGenome-file.tar.gz>`
-
-5. Generate the GTF file with R txdb libraries.
-
-6. Move move all the indexes already created by Illumina iGenomes for bwa (Host/VersionOfTheGenome/Sequence/Bowtie2Index/*) and bowtie2 from Sequence/ (Host/VersionOfTheGenome/Sequence/BWAIndex/*) in the current folder.
-
-`cp <iGenome-file>/Host/<version>/Sequence/Bowtie2Index/* .`
-
-`cp <iGenome-file>/Host/<version>/Sequence/BWAIndex/* .`
-
-7. Move the fasta file containing the sequence information of the reference genome, (WholeGenomeFasta) to the current directory
-
-`cp <iGenome-file>/Host/<version>/Sequence/WholeGenomeFasta/RefGen1.fa* .`
-
-8. Build the indexes for RNAseq and ChIPSeq:
-
-`bwa index <genome>.fa`
-`bowtie2-build <genome>.fa <genome>`
+`<R installation diretory>/bin/Rscript downloadGenomes.R ../conf/genomes.txt`
