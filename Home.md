@@ -6,10 +6,10 @@ For a full description of HTS-flow and the supported analyses, go to  : [HTS-flo
 
 Documentation:
 
-* [Data structure](../Data-structure)
-* [Installation](../Installation) 
-* [Running the pipelines](../Running-the-pipelines)
-* [Genomes](../Genomes)
-* [User authentication](../User-authentication)
-* [Third party software and libraries](../Third-party-software)
+* [Data structure](https://github.com/arnaudceol/htsflow/wiki/Data-structure)
+* [Installation](https://github.com/arnaudceol/htsflow/wiki/Installation) 
+* [Running the pipelines](https://github.com/arnaudceol/htsflow/wiki/Running-the-pipelines)
+* [Genomes](https://github.com/arnaudceol/htsflow/wiki/Genomes)
+* [User authentication](https://github.com/arnaudceol/htsflow/wiki/User-authentication)
+* [Third party software and libraries](https://github.com/arnaudceol/htsflow/wiki/Third-party-software)
 
